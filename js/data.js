@@ -43,7 +43,7 @@ window.SITE = {
      heroPoster: a photo shown while the video loads, and shown instead of
        the video for visitors who have "reduce motion" turned on, e.g. "assets/hero.jpg". */
   media: {
-      heroVideo:  "assets/Shivaratri.mp4",
+      heroVideo:  "assets/Hero Video.mp4",
     heroPoster: ""
   },
 
