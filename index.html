@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baba Pashupatinath Builders and Designs | Design &amp; Construction, Kathmandu</title>
+  <meta name="description" content="Design and construction for homes, commercial buildings and interiors in Kathmandu, Nepal. Get a quote on WhatsApp.">
+  <meta name="theme-color" content="#1f2124">
+  <link rel="icon" href="assets/logo-placeholder.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional: the site still works with fallback fonts if these fail to load) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Serif+Devanagari:wght@700&family=Playfair+Display:wght@700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <!-- LOGO (header): replace assets/logo-placeholder.svg with your logo file -->
+      <a class="brand" href="#top" aria-label="Baba Pashupatinath Builders and Designs">
+        <img class="brand__logo" src="assets/logo.png" alt="" width="1501" height="939">
+        <span class="brand__name"><span data-i18n="brandName">Baba Pashupatinath</span><span class="brand__tag" data-i18n="brandTag">Builders and Designs</span></span>
+      </a>
+
+      <button class="menu-btn"   type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-i18n-aria="menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about" data-i18n="navAbout">About</a></li>
+          <li><a class="nav__link" href="#services" data-i18n="navServices">Services</a></li>
+          <li><a class="nav__link" href="#projects" data-i18n="navProjects">Projects</a></li>
+          <li><a class="nav__link" href="#gallery" data-i18n="navGallery">Gallery</a></li>
+          <li><a class="nav__link" href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+        <a class="btn btn--gold btn--sm" href="#quote" data-i18n="navEnquiry">Quick enquiry</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="ne" aria-pressed="false">नेपाली</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================= HERO ============================= -->
+    <!-- Background video / image is set in js/data.js → media.heroVideo / media.heroPoster -->
+    <section class="hero" id="top">
+      <div class="hero__media" id="hero-media" aria-hidden="true"></div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow" data-i18n="heroEyebrow">Design &amp; Construction</p>
+        <h1 class="hero__title">
+          <span class="hero__word" data-i18n="heroW1">Dream.</span>
+          <span class="hero__word" data-i18n="heroW2">Design.</span>
+          <span class="hero__word hero__word--gold" data-i18n="heroW3">Construct.</span>
+        </h1>
+        <p class="hero__sub" data-i18n="heroSub">Homes, commercial buildings and interiors in Kathmandu, designed and built by one team.</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#quote" data-i18n="heroCta1">Get a quote</a>
+          <a class="btn btn--outline" href="#projects" data-i18n="heroCta2">See our work</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll" data-i18n-aria="scroll"><span></span></a>
+    </section>
+
+    <!-- ============================ VISION ============================ -->
+    <section class="section section--light" id="about">
+      <div class="container vision">
+        <span class="section__eyebrow" data-i18n="aboutEyebrow">Our vision</span>
+        <h2 class="vision__title" data-i18n="aboutTitle">One team for design and construction.</h2>
+        <p class="vision__text" data-i18n="aboutText">Baba Pashupatinath Builders and Designs is a design and construction company based in Kathmandu. We plan and build homes, commercial buildings and renovations, with options for different budgets.</p>
+        <ul class="pills" id="about-points"><!-- filled from js/data.js --></ul>
+      </div>
+    </section>
+
+    <!-- ============================ SERVICES ========================== -->
+    <section class="section section--dark" id="services">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow" data-i18n="servicesEyebrow">What we do</span>
+          <h2 class="section__title" data-i18n="servicesTitle">Our services</h2>
+          <p class="section__sub" data-i18n="servicesSub">Built around your needs and your budget.</p>
+        </div>
+        <div class="grid grid--services" id="services-list"><!-- filled from js/data.js --></div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED PROJECT (slider) ================ -->
+    <section class="section" id="projects">
+      <div class="container featured" id="featured">
+        <div class="featured__media">
+          <div class="slider">
+            <img id="slider-img" src="assets/placeholders/residence.svg" alt="" width="800" height="600">
+            <span class="slider__badge" id="slider-badge" hidden></span>
+          </div>
+          <div class="slider__bar">
+            <button class="slider__btn" id="slider-prev" type="button" aria-label="Previous photo" data-i18n-aria="prev">&#8592;</button>
+            <span class="slider__count" id="slider-count" aria-live="polite">1 / 1</span>
+            <button class="slider__btn" id="slider-next" type="button" aria-label="Next photo" data-i18n-aria="next">&#8594;</button>
+          </div>
+        </div>
+        <div class="featured__info">
+          <span class="section__eyebrow" data-i18n="projectsEyebrow">Featured project</span>
+          <h2 class="section__title" id="featured-title"></h2>
+          <p class="project__meta" id="featured-meta"></p>
+          <p class="section__sub" id="featured-text"></p>
+          <a class="btn btn--dark" href="#gallery" data-i18n="viewAll">View all projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= GALLERY ========================== -->
+    <section class="section section--light" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow" data-i18n="galleryEyebrow">Our work</span>
+          <h2 class="section__title" data-i18n="galleryTitle">Project gallery</h2>
+          <p class="section__sub" data-i18n="gallerySub">Photos of our projects. Tap any photo to enlarge it.</p>
+        </div>
+        <div class="gallery" id="gallery-list"><!-- filled from js/data.js --></div>
+      </div>
+    </section>
+
+    <!-- ======= TESTIMONIALS (hidden automatically when the list in data.js is empty) ======= -->
+    <section class="section section--dark" id="testimonials" hidden>
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow" data-i18n="testiEyebrow">Clients</span>
+          <h2 class="section__title" data-i18n="testiTitle">What our clients say</h2>
+        </div>
+        <div class="grid" id="testimonials-list"></div>
+      </div>
+    </section>
+
+    <!-- ======= CLIENT LOGOS (hidden automatically when the list in data.js is empty) ======= -->
+    <section class="section" id="clients" hidden>
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="clientsTitle">Trusted by</h2>
+        </div>
+        <ul class="logos" id="clients-list"></ul>
+      </div>
+    </section>
+
+    <!-- ============================ PROCESS =========================== -->
+    <section class="section section--dark" id="process">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow" data-i18n="processEyebrow">Step by step</span>
+          <h2 class="section__title" data-i18n="processTitle">How we work</h2>
+          <p class="section__sub" data-i18n="processSub">A clear process from the first conversation to handover.</p>
+        </div>
+        <div class="grid steps" id="process-list"><!-- filled from js/data.js --></div>
+      </div>
+    </section>
+
+    <!-- ============================== QUOTE =========================== -->
+    <section class="section" id="quote">
+      <div class="container quote">
+        <div>
+          <span class="section__eyebrow" data-i18n="quoteEyebrow">Quick enquiry</span>
+          <h2 class="section__title" data-i18n="quoteTitle">Tell us about your project</h2>
+          <p class="section__sub" data-i18n="quoteSub">Fill in a few details. When you press the button, WhatsApp opens with your message ready to send to us.</p>
+        </div>
+
+        <form class="form" id="quote-form" novalidate>
+          <div class="field">
+            <label for="q-name" data-i18n="fName">Your name</label>
+            <input id="q-name" name="name" type="text" autocomplete="name" required maxlength="80">
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="q-type" data-i18n="fType">Project type</label>
+              <select id="q-type" name="type" required></select>
+            </div>
+            <div class="field">
+              <label for="q-budget" data-i18n="fBudget">Budget range</label>
+              <select id="q-budget" name="budget"></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-location" data-i18n="fLocation">Project location</label>
+            <input id="q-location" name="location" type="text" required maxlength="120" data-i18n-placeholder="fLocationPh" placeholder="e.g. Jorpati, Kathmandu">
+          </div>
+          <div class="field">
+            <label for="q-message" data-i18n="fMessage">Details (optional)</label>
+            <textarea id="q-message" name="message" maxlength="600" data-i18n-placeholder="fMessagePh" placeholder="Plot size, number of floors, timeline..."></textarea>
+          </div>
+          <!-- Honeypot field: real visitors never see or fill this -->
+          <div class="hp" aria-hidden="true"><label>Leave empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+          <p class="form__error" id="quote-error" role="alert" hidden></p>
+          <button class="btn btn--whatsapp btn--block" type="submit">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0 11.9 11.9 0 0 0 1.7 17.8L0 24l6.4-1.7A11.9 11.9 0 0 0 12 24a11.9 11.9 0 0 0 8.5-20.5zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.4-7.3c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 0 0 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.6 14.6 0 0 0 5.6 4.9c2.1.9 2.9.9 3.9.8a3.3 3.3 0 0 0 2.2-1.6 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg>
+            <span data-i18n="fSend">Send on WhatsApp</span>
+          </button>
+          <p class="form__hint" data-i18n="fHint">The message is sent from your own WhatsApp. Nothing is stored on this website.</p>
+          <p class="form__fallback" id="quote-fallback" hidden>
+            <span data-i18n="fFallback">WhatsApp did not open?</span>
+            <a id="quote-fallback-link" href="#" target="_blank" rel="noopener noreferrer" data-i18n="fFallbackLink">Tap here</a>
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============================= CONTACT ========================== -->
+    <section class="section section--light" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow" data-i18n="contactEyebrow">Get in touch</span>
+          <h2 class="section__title" data-i18n="contactTitle">Contact us</h2>
+        </div>
+        <ul class="contact-list" id="contact-list"><!-- filled from js/data.js --></ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <!-- LOGO (footer): same placeholder file as the header -->
+          <a class="brand" href="#top" aria-label="Back to top">
+            <img class="brand__logo" src="assets/logo.png" alt="" width="3066" height="2966">
+            <span class="brand__name"><span data-i18n="brandName">Baba Pashupatinath</span><span class="brand__tag" data-i18n="brandTag">Builders and Designs</span></span>
+          </a>
+          <ul class="social footer__social" id="social-list"><!-- filled from js/data.js --></ul>
+        </div>
+        <div>
+          <h2 class="footer__title" data-i18n="navContact">Contact</h2>
+          <div id="footer-contact"><!-- filled from js/data.js --></div>
+        </div>
+        <div>
+          <h2 class="footer__title" data-i18n="footMenu">Menu</h2>
+          <ul class="footer__links">
+            <li><a href="#about" data-i18n="navAbout">About</a></li>
+            <li><a href="#services" data-i18n="navServices">Services</a></li>
+            <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+            <li><a href="#gallery" data-i18n="navGallery">Gallery</a></li>
+            <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title" data-i18n="navServices">Services</h2>
+          <ul class="footer__links" id="footer-services"><!-- filled from js/data.js --></ul>
+        </div>
+      </div>
+      <p class="footer__bottom"><span id="year"></span> <span data-site="legalName">Baba Pashupatinath Builders and Designs Pvt. Ltd.</span> <span data-i18n="rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <!-- Photo viewer (opens when a gallery photo is tapped) -->
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Close" data-i18n-aria="close">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Previous photo" data-i18n-aria="prev">&#8592;</button>
+    <img id="lightbox-img" src="" alt="">
+    <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Next photo" data-i18n-aria="next">&#8594;</button>
+  </dialog>
+
+  <!-- Floating WhatsApp button -->
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0 11.9 11.9 0 0 0 1.7 17.8L0 24l6.4-1.7A11.9 11.9 0 0 0 12 24a11.9 11.9 0 0 0 8.5-20.5zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A9.8 9.8 0 1 1 12 21.8zm5.4-7.3c-.3-.1-1.7-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1-.3.2-.6.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 0 0 0-.5l-.9-2.1c-.2-.5-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.6 14.6 0 0 0 5.6 4.9c2.1.9 2.9.9 3.9.8a3.3 3.3 0 0 0 2.2-1.6 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg>
+    <span class="wa-float__label" data-i18n="waChat">Chat on WhatsApp</span>
+  </a>
+
+  <!-- Content first, then translations, then the logic. -->
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
